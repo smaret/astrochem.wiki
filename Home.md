@@ -17,8 +17,8 @@ sudo port install gcc49 sundials hdf5 python27 py27-numpy py27-biggles py27-h5py
 Make sure to select the MacPorts versions of GCC and Python during Astrochem configuration:
 
 ```shell
-% ./configure CC=gcc-mp-4.9 FC=gfortran-mp-4.9  F77=gfortran-mp-4.9  CPPFLAGS="-I/opt/local/include" LDFLAGS="-L/opt/local/lib"
-% make
+./configure CC=gcc-mp-4.9 FC=gfortran-mp-4.9  F77=gfortran-mp-4.9  CPPFLAGS="-I/opt/local/include" LDFLAGS="-L/opt/local/lib"
+make
 ```
 
 
