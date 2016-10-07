@@ -1,23 +1,30 @@
-# Welcome to the Astrochem wiki!
+Welcome to the Astrochem wiki!
 
 This wiki contains information that may be useful to Astrochem users and developers. For a full documentation, see [ReadTheDoc](http://astrochem.readthedocs.org/en/latest/) instead.
 
-## Installation tips
+# Installation tips
 
 The [INSTALL.md](https://github.com/smaret/astrochem/blob/master/INSTALL.md) file in Astrochem distribution contains generic installation instructions. Here we give some platform-specific installation tips.
 
-### MacOS X
+## macOS
 
-Astrochem dependencies can be installed with MacPorts as follows:
+Astrochem dependencies can be installed with [Homebrew](http://brew.sh) as follows:
 
 ```shell
-sudo port install gcc49 sundials hdf5 python27 py27-numpy py27-biggles py27-h5py
+brew tap homebrew/science
+brew install gcc6 sundials hdf5 python
 ```
 
-Make sure to select the MacPorts versions of GCC and Python during Astrochem configuration:
+Once Python has been installed with Homebrew, Python modules can be installed with `pip`:
 
 ```shell
-./configure CC=gcc-mp-4.9 FC=gfortran-mp-4.9  F77=gfortran-mp-4.9  CPPFLAGS="-I/opt/local/include" LDFLAGS="-L/opt/local/lib"
+pip2.7 install numpy h5py==2.5.0
+```
+
+Make sure to select the Homebrew versions of GCC and Python during Astrochem configuration:
+
+```shell
+./configure CC=gcc-6 PYTHON=python2.7
 make
 ```
 
