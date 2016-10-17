@@ -18,7 +18,7 @@ brew install gcc6 sundials hdf5 python
 Once Python has been installed with Homebrew, Python modules can be installed with `pip`:
 
 ```shell
-pip2.7 install numpy h5py==2.5.0
+pip2.7 install numpy h5py==2.5.0 cython
 ```
 
 Make sure to select the Homebrew versions of GCC and Python during Astrochem configuration:
