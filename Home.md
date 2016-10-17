@@ -24,10 +24,9 @@ pip2.7 install numpy h5py==2.5.0 cython
 Make sure to select the Homebrew versions of GCC and Python during Astrochem configuration:
 
 ```shell
-./configure CC=gcc-6 PYTHON=python2.7
+./configure CC=gcc-6 F77=gfortran-6 PYTHON=python2.7
 make
 ```
-
 
 
 
