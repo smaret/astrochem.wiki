@@ -28,5 +28,26 @@ Make sure to select the Homebrew versions of GCC and Python during Astrochem con
 make
 ```
 
+## Linux/Ubuntu
+
+The dependencies can be installed with `apt`:
+
+```shell
+sudo apt install gfortran libsundials-serial-dev libhdf5-serial-dev
+```
+
+Python modules can be installed with `pip`, as for macOS:
+
+```shell
+pip install numpy h5py==2.5.0 cython
+```
+
+Compilation is done as follows:
+
+```shell
+./configure CPPFLAGS="-I/usr/lib/include/hdf5/serial"
+make
+```
+
 
 
