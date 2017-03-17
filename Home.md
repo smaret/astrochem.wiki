@@ -12,13 +12,13 @@ Astrochem dependencies can be installed with [Homebrew](http://brew.sh) as follo
 
 ```shell
 brew tap homebrew/science
-brew install gcc6 sundials hdf5 python
+brew install gcc6 sundials hdf5 python plotutils --with-x11
 ```
 
 Once Python has been installed with Homebrew, Python modules can be installed with `pip`:
 
 ```shell
-pip2.7 install numpy h5py==2.5.0 cython
+pip2.7 install numpy h5py==2.5.0 cython biggles
 ```
 
 Make sure to select the Homebrew versions of GCC and Python during Astrochem configuration:
@@ -33,13 +33,13 @@ make
 The dependencies can be installed with `apt`:
 
 ```shell
-sudo apt install gfortran libsundials-serial-dev libhdf5-serial-dev
+sudo apt install gfortran libsundials-serial-dev libhdf5-serial-dev libplot-dev plotutils
 ```
 
 Python modules can be installed with `pip`, as for macOS:
 
 ```shell
-pip install numpy h5py==2.5.0 cython
+pip install numpy h5py==2.5.0 cython biggles
 ```
 
 Compilation is done as follows:
