@@ -45,7 +45,7 @@ pip install numpy h5py==2.5.0 cython biggles
 Compilation is done as follows:
 
 ```shell
-./configure CPPFLAGS="-I/usr/lib/include/hdf5/serial"
+./configure CPPFLAGS="-I/usr/include/hdf5/serial"
 make
 ```
 
