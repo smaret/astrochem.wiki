@@ -65,7 +65,7 @@ conda create --name astrochem python=2.7 cython numpy h5py=2.5.0
 #then activate the environement before you run astrochem/configure
 
 conda activate astrochem
-#or ...
+#or, depending exactly how you anaconda distribution is set
 source activate astrochem
 
 # biggles can not be installed with conda https://github.com/biggles-plot/biggles
