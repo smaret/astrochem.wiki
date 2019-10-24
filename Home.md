@@ -6,8 +6,6 @@ This wiki contains information that may be useful to Astrochem users and develop
 
 The [INSTALL.md](https://github.com/smaret/astrochem/blob/master/INSTALL.md) file in Astrochem distribution contains generic installation instructions. Here we give some platform-specific installation tips.
 
-
-
 ## macOS
 
 Astrochem dependencies can be installed with [Homebrew](http://brew.sh) as follows:
@@ -24,7 +22,6 @@ During Astrochem configuration, make sure to select the Homebrew versions of GCC
 ./configure CC=gcc-6 F77=gfortran-6 PYTHON=python2.7
 make
 ```
-
 
 ## Linux/Ubuntu
 
@@ -70,6 +67,15 @@ source activate astrochem
 
 # biggles can not be installed with conda https://github.com/biggles-plot/biggles
 conda install pip
-pip install biggles 
+pip install biggles
+
+## Nix (macos and Linux)
+
+It is possible to install all Astrochem dependencies (including Python modules) using the [`nix`](http://nixos.org/nix). In Astrochem source directory, run:
+
+```shell
+nix-shell
+./bootstrap
+make
 ```
 
