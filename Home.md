@@ -81,7 +81,7 @@ pip install biggles
 
 ## Nix (macos and Linux)
 
-It is possible to install all Astrochem dependencies (including Python modules) using the [`nix`](http://nixos.org/nix). In Astrochem source directory, run:
+It is possible to install all Astrochem dependencies (including Python modules) using [`nix`](http://nixos.org/nix). In Astrochem source directory, run:
 
 ```shell
 nix-shell
