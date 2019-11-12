@@ -15,25 +15,29 @@ instructions. Here we give some platform-specific installation tips.
 
 ### Using Homebrew
 
-Astrochem dependencies can be installed with [Homebrew](http://brew.sh) as follows:
+Astrochem dependencies (except for SUNDIALS) can be installed with
+[Homebrew](http://brew.sh) as follows:
 
 ```shell
-brew install xquartz
-brew install gcc6 # warning: this step alone might take ~1h
-brew install gcc6 hdf5 plotutils --with-x11
+brew install autoconf automake gcc@9 hdf5 libtool plotutils python@2
 ```
 
-Once Python has been installed with Homebrew, Python modules can be installed with pip:
+Version of SUNDIALS in Homebrew is incompatible with Astrochem so it
+needs to be installed by hand (we recommand version 2.7.0).
+
+Once Python has been installed with Homebrew, Python modules (expect
+for Biggles) can be installed with pip:
 
 ```
-pip2.7 install numpy h5py==2.5.0
+pip2 install numpy h5py==2.5.0
 ```
 
 During Astrochem configuration, make sure to select the Homebrew
 versions of GCC and Python
 
 ```shell
-./configure CC=gcc-6 F77=gfortran-6 PYTHON=python2.7
+./bootstrap
+./configure CC=/usr/local/bin/gcc-9 F77=/usr/local/bin/gfortran-9 PYTHON=/usr/local/bin/python2
 make
 ```
 
@@ -70,8 +74,8 @@ make install
 ### Nix
 
 Finally, it is possible to install all Astrochem dependencies
-(including Python modules) using [`nix`](http://nixos.org/nix). In
-Astrochem source directory, run:
+(including Python modules, except for Biggles) using
+[`nix`](http://nixos.org/nix). In Astrochem source directory, run:
 
 ```shell
 nix-shell
