@@ -19,17 +19,17 @@ Astrochem dependencies (except for SUNDIALS) can be installed with
 [Homebrew](http://brew.sh) as follows:
 
 ```shell
-brew install autoconf automake gcc@9 hdf5 libtool plotutils python@2
+brew install autoconf automake gcc@9 hdf5 libtool plotutils python3
 ```
 
 Version of SUNDIALS in Homebrew is incompatible with Astrochem so it
-needs to be installed by hand (we recommand version 2.7.0).
+needs to be installed by hand (we recommend version 2.7.0).
 
 Once Python has been installed with Homebrew, Python modules (expect
 for Biggles) can be installed with pip:
 
 ```
-pip2 install numpy h5py==2.5.0
+pip3 install numpy h5py==2.5.0
 ```
 
 During Astrochem configuration, make sure to select the Homebrew
@@ -37,7 +37,7 @@ versions of GCC and Python
 
 ```shell
 ./bootstrap
-./configure CC=/usr/local/bin/gcc-9 F77=/usr/local/bin/gfortran-9 PYTHON=/usr/local/bin/python2
+./configure CC=/usr/local/bin/gcc-9 F77=/usr/local/bin/gfortran-9 PYTHON=/usr/local/bin/python3
 make
 ```
 
@@ -48,7 +48,7 @@ Alternatively, it is possible to install Astrochem dependencies with
 containing all dependencies (expect for Biggles) with:
 
 ```shell
-conda create --name astrochem -c conda-forge sundials==2.7.0 python=2.7 cython numpy h5py autoconf automake libtool gfortran_osx-64
+conda create --name astrochem -c conda-forge sundials==2.7.0 python cython numpy h5py autoconf automake libtool gfortran_osx-64
 ```
 
 This environment can be activated with:
