@@ -44,7 +44,7 @@ make
 
 Alternatively, it is possible to install Astrochem dependencies with
 [Conda](http://conda.io). One can create a virtual environment
-containing all dependencies (expect for Biggles) with:
+containing all dependencies with:
 
 ```shell
 conda create --name astrochem -c conda-forge sundials==2.7.0 python cython numpy matplotlib h5py autoconf automake libtool gfortran_osx-64
