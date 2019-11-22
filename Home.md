@@ -19,7 +19,7 @@ Astrochem dependencies (except for SUNDIALS) can be installed with
 [Homebrew](http://brew.sh) as follows:
 
 ```shell
-brew install autoconf automake gcc@9 hdf5 libtool plotutils python3
+brew install autoconf automake gcc@9 hdf5 libtool python3
 ```
 
 Version of SUNDIALS in Homebrew is incompatible with Astrochem so it
