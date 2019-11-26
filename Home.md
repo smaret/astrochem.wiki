@@ -15,20 +15,16 @@ instructions. Here we give some platform-specific installation tips.
 
 ### Using Homebrew
 
-Astrochem dependencies (except for SUNDIALS) can be installed with
-[Homebrew](http://brew.sh) as follows:
+Astrochem dependencies can be installed with [Homebrew](http://brew.sh) as follows:
 
 ```shell
-brew install autoconf automake gcc@9 hdf5 libtool python3
+brew install autoconf automake gcc@9 hdf5 libtool python3 sundials
 ```
-
-Version of SUNDIALS in Homebrew is incompatible with Astrochem so it
-needs to be installed by hand (we recommend version 2.7.0).
 
 Once Python has been installed with Homebrew, all the required Python modules can be installed with pip:
 
 ```
-pip3 install numpy matplotlib h5py==2.5.0 cython
+pip3 install numpy matplotlib h5py cython
 ```
 
 During Astrochem configuration, make sure to select the Homebrew
@@ -36,7 +32,7 @@ versions of GCC and Python
 
 ```shell
 ./bootstrap
-./configure CC=/usr/local/bin/gcc-9 F77=/usr/local/bin/gfortran-9 PYTHON=/usr/local/bin/python3
+./configure CC=/usr/local/bin/gcc-9 PYTHON=/usr/local/bin/python3 CPPFLAGS=-I/usr/local/include LDFLAGS=-L/usr/local/lib
 make
 ```
 
@@ -47,7 +43,7 @@ Alternatively, it is possible to install Astrochem dependencies with
 containing all dependencies with:
 
 ```shell
-conda create --name astrochem -c conda-forge sundials==2.7.0 python cython numpy matplotlib h5py autoconf automake libtool gfortran_osx-64
+conda create --name astrochem -c conda-forge sundials python cython numpy matplotlib h5py autoconf automake libtool gfortran_osx-64
 ```
 
 This environment can be activated with:
