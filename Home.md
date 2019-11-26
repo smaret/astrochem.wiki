@@ -6,8 +6,7 @@ and developers. For a full documentation, see
 
 # Installation tips
 
-The
-[INSTALL.md](https://github.com/smaret/astrochem/blob/master/INSTALL.md)
+The [INSTALL.md](https://github.com/smaret/astrochem/blob/master/INSTALL.md)
 file in Astrochem distribution contains generic installation
 instructions. Here we give some platform-specific installation tips.
 
@@ -43,7 +42,7 @@ Alternatively, it is possible to install Astrochem dependencies with
 containing all dependencies with:
 
 ```shell
-conda create --name astrochem -c conda-forge sundials python cython numpy matplotlib h5py autoconf automake libtool gfortran_osx-64
+conda create --name astrochem -c conda-forge sundials python cython numpy matplotlib h5py autoconf automake libtool
 ```
 
 This environment can be activated with:
@@ -87,7 +86,7 @@ On Ubuntu (or Debian) Linux, the dependencies can be installed with
 `apt`:
 
 ```shell
-sudo apt install gfortran libsundials-serial-dev libhdf5-serial-dev libplot-dev plotutils
+sudo apt install gfortran libsundials-serial-dev libhdf5-serial-dev
 ```
 
 Python modules can be installed with `pip`, as for macOS:
