@@ -32,7 +32,7 @@ versions of GCC and Python
 
 ```shell
 ./bootstrap
-./configure CC=/usr/local/bin/gcc-9 PYTHON=/usr/local/bin/python3 CPPFLAGS=-I/usr/local/include LDFLAGS=-L/usr/local/lib
+./configure CC=/usr/local/bin/gcc-9 PYTHON=/usr/local/bin/python3 CPPFLAGS="-I/usr/local/include" LDFLAGS="-L/usr/local/lib"
 make
 ```
 
@@ -56,7 +56,7 @@ To compile Astrochem, use the following cammands:
 
 ```
 ./bootstrap
-./configure CPPFLAGS=-I$CONDA_PREFIX/include LDFLAGS="-Wl,-rpath,$CONDA_PREFIX/lib -L/$CONDA_PREFIX/lib"  --prefix=$CONDA_PREFIX
+./configure CPPFLAGS="-I$CONDA_PREFIX/include" LDFLAGS="-Wl,-rpath,$CONDA_PREFIX/lib -L/$CONDA_PREFIX/lib"  --prefix=$CONDA_PREFIX
 make
 ```
 
@@ -75,6 +75,7 @@ Finally, it is possible to install all Astrochem dependencies
 ```shell
 nix-shell
 ./bootstrap
+./configure
 make
 ```
 
