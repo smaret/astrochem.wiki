@@ -80,27 +80,11 @@ make
 
 ## Linux/Ubuntu
 
-### Using Apt and Pip
+### Using Apt
 
 On Ubuntu (or Debian) Linux, the dependencies can be installed with
-`apt`:
-
-```shell
-sudo apt install gfortran libsundials-serial-dev libhdf5-serial-dev
-```
-
-Python modules can be installed with `pip`, as for macOS:
-
-```shell
-pip install numpy matplotlib h5py==2.5.0 cython 
-```
-
-Compilation is done as follows:
-
-```shell
-./configure CPPFLAGS="-I/usr/include/hdf5/serial"
-make
-```
+`apt`. Unfortunately, the version of SUNDIALS that is currently available
+in these distributions is too old and it is incompatible with Astrochem.
 
 ### Using Conda
 
