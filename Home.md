@@ -88,8 +88,7 @@ in these distributions is too old and it is incompatible with Astrochem.
 
 ### Using Conda
 
-It should be possible to install Astrochem dependencies on Linux using
-Conda, but I haven't tested it.
+See the instructions for Conda on macOS.
 
 ### Using Nix
 
