@@ -22,7 +22,7 @@ brew install autoconf automake gcc@9 hdf5 libtool python3 sundials
 
 Once Python has been installed with Homebrew, all the required Python modules can be installed with pip:
 
-```
+```shell
 pip3 install numpy matplotlib h5py cython
 ```
 
@@ -47,13 +47,13 @@ conda create --name astrochem -c conda-forge sundials python cython numpy matplo
 
 This environment can be activated with:
 
-```
+```shell
 conda activate astrochem
 ```
 
 To compile Astrochem, use the following cammands:
 
-```
+```shell
 ./bootstrap &&
 ./configure CPPFLAGS="-I$CONDA_PREFIX/include" LDFLAGS="-Wl,-rpath,$CONDA_PREFIX/lib -L/$CONDA_PREFIX/lib"  --prefix=$CONDA_PREFIX &&
 make
