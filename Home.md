@@ -30,8 +30,8 @@ During Astrochem configuration, make sure to select the Homebrew
 versions of GCC and Python
 
 ```shell
-./bootstrap
-./configure CC=/usr/local/bin/gcc-9 PYTHON=/usr/local/bin/python3 CPPFLAGS="-I/usr/local/include" LDFLAGS="-L/usr/local/lib"
+./bootstrap &&
+./configure CC=/usr/local/bin/gcc-9 PYTHON=/usr/local/bin/python3 CPPFLAGS="-I/usr/local/include" LDFLAGS="-L/usr/local/lib" &&
 make
 ```
 
