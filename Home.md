@@ -54,8 +54,8 @@ conda activate astrochem
 To compile Astrochem, use the following cammands:
 
 ```
-./bootstrap
-./configure CPPFLAGS="-I$CONDA_PREFIX/include" LDFLAGS="-Wl,-rpath,$CONDA_PREFIX/lib -L/$CONDA_PREFIX/lib"  --prefix=$CONDA_PREFIX
+./bootstrap &&
+./configure CPPFLAGS="-I$CONDA_PREFIX/include" LDFLAGS="-Wl,-rpath,$CONDA_PREFIX/lib -L/$CONDA_PREFIX/lib"  --prefix=$CONDA_PREFIX &&
 make
 ```
 
