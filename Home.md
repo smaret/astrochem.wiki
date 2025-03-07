@@ -42,7 +42,7 @@ Alternatively, it is possible to install Astrochem dependencies with
 containing all dependencies with:
 
 ```shell
-conda create --name astrochem -c conda-forge sundials=5.7.0 python cython numpy matplotlib h5py autoconf automake libtool
+conda create --name astrochem -c conda-forge sundials python cython numpy matplotlib h5py autoconf automake libtool
 ```
 
 This environment can be activated with:
